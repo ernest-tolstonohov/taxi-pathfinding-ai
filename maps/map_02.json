@@ -1,0 +1,100 @@
+{
+  "map_name": "maps/map_02.json",
+  "description": "Ring-road. taxi_start is intentionally isolated by walls.",
+  "size": 7,
+  "grid": [
+    [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      2,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      2,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ]
+  ],
+  "taxi_start": [
+    0,
+    0
+  ],
+  "passengers": [
+    {
+      "id": 1,
+      "pickup": [
+        0,
+        3
+      ],
+      "dropoff": [
+        3,
+        0
+      ],
+      "priority": 1
+    },
+    {
+      "id": 2,
+      "pickup": [
+        6,
+        3
+      ],
+      "dropoff": [
+        3,
+        6
+      ],
+      "priority": 2
+    }
+  ]
+}
